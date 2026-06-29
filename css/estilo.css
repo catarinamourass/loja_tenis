@@ -64,7 +64,78 @@ footer {
 /****MEDIA QUERIE****/
 
 /****RESOLUÇÃO ATÉ 420PX****/
-/*SUMIR LOGO, TEXTO SOME, DESTAQUE UM EMBAIXO DO OUTRO
+/*SUMIR LOGO, TEXTO SOME, DESTAQUE UM EMBAIXO DO OUTRO*/
+
+@media (max-width: 420px) {
+
+    #logo {
+        display: none;
+    }
+
+    #texto {
+        display: none;
+    }
+
+    #destaque {
+        display: flex;
+        flex-direction: column;
+        gap: 20px; /* Espaço entre os cards*/
+    }
+
+    .cards {
+        width: 100%;
+    }
+
+}
 
 /****RESOLUÇÃO ATÉ 700PX****/
 /*LOGO FICA EM CIMA 100%, MENU 70% E BOTAO 30%, TEXTO SOBRE IMAGEM, DESTAQUE EXIBIÇÃO DE 2 PRODUTOS*/
+
+@media (max-width: 700px) {
+
+    header{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    #logo{
+        width: 100%;
+    }
+
+    #menu{
+        width: 70%;
+    }
+
+    #botao{
+        width: 30%;
+    }
+
+    #banner{
+        position: relative;
+    }
+
+    #imagem{
+        width: 100%;
+    }
+
+    #texto{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80%;
+        text-align: center;
+    }
+
+    #destaque{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .cards{
+        width: 48%;
+        margin-bottom: 20px;
+    }
+
+}
